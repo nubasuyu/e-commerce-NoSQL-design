@@ -1,0 +1,8 @@
+[
+  {
+    "product_id": "P1001",
+    "total_stock": 250,
+    "warehouse_count": 3,
+    "low_stock_alert": false
+  }
+]

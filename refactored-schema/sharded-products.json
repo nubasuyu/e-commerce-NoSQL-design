@@ -1,0 +1,86 @@
+[
+  {
+    "_id": "P1001",
+
+    "shard_key": "Electronics",
+
+    "product_name": "Wireless Headphones",
+
+    "category": "Electronics",
+
+    "price": 150,
+
+    "stock": 250,
+
+    "brand": "Sony",
+
+    "description": "Noise cancelling Bluetooth headphones",
+
+    "tags": [
+      "wireless",
+      "audio",
+      "bluetooth"
+    ],
+
+    "ratings": {
+      "average_rating": 4.5,
+      "review_count": 1240
+    },
+
+    "sales_summary": {
+      "daily_sales": 120,
+      "weekly_sales": 800,
+      "monthly_sales": 3200
+    },
+
+    "warehouse_locations": [
+      "Lagos",
+      "Abuja",
+      "Port Harcourt"
+    ],
+
+    "created_at": "2026-05-10T10:00:00Z"
+  },
+
+  {
+    "_id": "P1002",
+
+    "shard_key": "Fashion",
+
+    "product_name": "Men Sneakers",
+
+    "category": "Fashion",
+
+    "price": 85,
+
+    "stock": 500,
+
+    "brand": "Nike",
+
+    "description": "Comfortable running sneakers",
+
+    "tags": [
+      "fashion",
+      "sports",
+      "shoes"
+    ],
+
+    "ratings": {
+      "average_rating": 4.7,
+      "review_count": 950
+    },
+
+    "sales_summary": {
+      "daily_sales": 210,
+      "weekly_sales": 1400,
+      "monthly_sales": 5000
+    },
+
+    "warehouse_locations": [
+      "Kano",
+      "Lagos"
+    ],
+
+    "created_at": "2026-05-10T10:15:00Z"
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {
+    "_id": "P1001",
+    "name": "Wireless Headphones",
+    "category": "Electronics",
+    "price": 150,
+    "stock": 250,
+    "tags": ["audio", "bluetooth"]
+  }
+]

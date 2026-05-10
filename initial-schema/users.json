@@ -1,0 +1,12 @@
+[
+  {
+    "_id": "U1001",
+    "name": "John Doe",
+    "email": "john@example.com",
+    "phone": "+2348012345678",
+    "address": {
+      "city": "Lagos",
+      "country": "Nigeria"
+    }
+  }
+]

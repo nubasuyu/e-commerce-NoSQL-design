@@ -1,0 +1,13 @@
+[
+  {
+    "customer_id": "U1001",
+    "order_id": "O5001",
+    "items": [
+      {
+        "product_id": "P1001",
+        "quantity": 2
+      }
+    ],
+    "delivery_status": "Processing"
+  }
+]
